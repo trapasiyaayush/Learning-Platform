@@ -1,0 +1,59 @@
+.heading {
+  color: #101828;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.subHeading {
+  color: #4a5565;
+  font-size: .875rem;
+}
+
+.customizeButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  border-radius: .5rem;
+  font-size: 0.865rem;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+  height: 36px;
+  padding: 5px 12px;
+  gap: 8px;
+  color: var(--foreground, #000);
+  background-color: #fff;
+  border: 1px solid #d1d5db;
+  cursor: pointer;
+}
+
+.customizeButton svg {
+  pointer-events: none;
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+}
+
+/* Hover & Focus */
+.customizeButton:hover {
+  background-color: var(--accent, #f1f1f1);
+  color: var(--accent-foreground, #111);
+}
+
+.widgetSection {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+
+@media (min-width: 992px) {
+  .widgetSection {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* .singleColumn {
+  grid-template-columns: 1fr !important;
+} */

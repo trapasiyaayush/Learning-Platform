@@ -1,0 +1,192 @@
+.videoContainer {
+  position: relative;
+  background: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+
+.centerWrapper {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.playButton {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+  cursor: pointer;
+  border: none;
+}
+
+.playButton:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: scale(1.1);
+}
+
+.icon {
+  width: 48px;
+  height: 48px;
+  color: white;
+}
+
+.controlsOverlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.6), transparent);
+  padding: 20px;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.videoContainer:hover .controlsOverlay {
+  opacity: 1;
+}
+
+.centerWrapper,
+.controlsOverlay {
+  pointer-events: none;
+}
+
+.controlButton,
+.playButton {
+  pointer-events: auto;
+}
+
+
+.controlWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.progressWrapper {
+  position: relative;
+  width: 100%;
+  height: 5px;
+}
+
+.progressBar {
+  width: 100%;
+  appearance: none;
+  height: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+  background: linear-gradient(to right,
+      #63268d 0%,
+      #a150da var(--progress-percent),
+      /*current play */
+      #d8b4fe var(--progress-percent),
+      /* for watched */
+
+      #d8b4fe var(--watched-percent),
+      /* keep watched as gray */
+
+      #faf5ff var(--watched-percent)
+      /* for unwatched */
+    );
+}
+
+/* thumb styling */
+.progressBar::-webkit-slider-thumb {
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  background: #a150da;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.leftControls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.controlButton {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: transparent;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s;
+  cursor: pointer;
+  border: none;
+}
+
+.videoElement {
+  height: 100%;
+  width: 100%;
+}
+
+.controlButton:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.smallIcon {
+  width: 20px;
+  height: 20px;
+}
+
+.timeText {
+  color: white;
+  font-size: 14px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 600;
+}
+
+.borderOverlay {
+  position: absolute;
+  inset: 0;
+  border: 1px solid #cbd5e1;
+  pointer-events: none;
+  border-radius: 14px;
+}
+
+.playerHighlight {
+  animation: player-focus-glow 700ms ease-out;
+  outline: none;
+}
+
+@keyframes player-focus-glow {
+  0% {
+    box-shadow: 0 0 0 0 rgba(99, 102, 241, 0.0);
+  }
+
+  30% {
+    box-shadow: 0 8px 30px rgba(99, 102, 241, 0.20);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 rgba(99, 102, 241, 0.0);
+  }
+}
+
+.videoContainer:focus {
+  box-shadow: 0 8px 30px rgba(99, 102, 241, 0.18);
+  outline: none;
+}

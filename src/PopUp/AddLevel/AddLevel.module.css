@@ -1,0 +1,205 @@
+.dialogContainer {
+  position: relative;
+  background: #fff;
+  border-radius: 10px;
+  padding: 24px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.3s ease;
+  overflow-y: auto;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5%);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Header */
+.dialogHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  text-align: left;
+}
+
+.dialogTitle {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.dialogDescription {
+  font-size: 14px;
+  color: #64748b;
+}
+
+
+.textarea {
+  resize: none;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.9375rem;
+  background-color: var(--input-background);
+  color: #111827;
+  transition: all 0.2s ease;
+  outline: none;
+  max-height: 4rem;
+}
+
+.textarea::placeholder {
+  color: #9ca3af;
+}
+
+.textarea:focus {
+  border-color: #532076;
+  box-shadow: 0 0 0 3px #53207680;
+}
+
+
+
+/* Form Section */
+.formSection {
+  margin-top: 0.6rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #0f172a;
+}
+
+.input {
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 0.9rem;
+  outline: none;
+  transition: 0.2s;
+  background-color: var(--input-background);
+  width: 210px;
+
+}
+
+.input:focus {
+  border-color: #532076;
+  box-shadow: 0 0 0 3px #53207680;
+}
+
+/* Color Row */
+.colorRow {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.colorPicker {
+  width: 70px;
+  height: 36px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: 1px solid #d1d5db;
+  padding: 6px 8px;
+}
+
+.colorInput {
+  flex: 1;
+}
+
+/* Preview */
+.previewBox {
+  background-color: var(--input-background);
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.previewLabel {
+  font-size: 0.75rem;
+  color: #6b7280;
+  margin-bottom: 0.5rem;
+}
+
+.previewTag {
+  display: inline-block;
+  color: #fff;
+  font-size: 0.85rem;
+  border-radius: 20px;
+  padding: 0.4rem 0.8rem;
+}
+
+/* Footer */
+.dialogFooter {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+.cancelBtn,
+.addBtn {
+  padding: 0.4rem 1.2rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: 0.2s;
+  border: none;
+  font-weight: 500;
+}
+
+.cancelBtn {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  color: #111827;
+}
+
+.cancelBtn:hover {
+  background: #e5e7eb;
+}
+
+.addBtn {
+  background: #532076;
+  color: white;
+}
+
+.addBtn:hover {
+  background: rgba(83, 32, 118, 0.9);
+}
+
+/* Close Button */
+.closeBtn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  opacity: 0.7;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.closeBtn:hover {
+  opacity: 1;
+}
+
+.closeBtn svg {
+  width: 14px;
+  height: 14px;
+}

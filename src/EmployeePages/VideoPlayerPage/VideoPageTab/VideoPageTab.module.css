@@ -1,0 +1,412 @@
+.container {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+
+.wrapper {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 100%;
+}
+
+.leftSection {
+  flex: 1;
+}
+
+.badgeContainer {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  border: 1px solid #f6e9ff;
+  background-color: #faf3ff;
+  color: #6d24a0;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 700;
+  font-size: 10px;
+  padding: 4px 10px;
+  width: fit-content;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+}
+
+.title {
+  font-weight: 700;
+  font-size: 24px;
+  color: #0f172a;
+  margin-bottom: 0.5rem;
+  line-height: 1.2;
+}
+
+.subtitle {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  color: #64748b;
+}
+
+.bookmarkButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  white-space: nowrap;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  border: 1px solid #e2e8f0;
+  background-color: #fff;
+  color: #000;
+  padding: 8px 16px;
+  height: 40px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.bookmarkButton:hover {
+  background-color: #f8fafc;
+}
+
+.bookmarkIcon {
+  width: 16px;
+  height: 16px;
+  margin-right: 4px;
+  color: #63268d;
+}
+
+.bookmarkText {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.tabcontainer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+
+/* Tabs Header */
+.tabList {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background-color: #f1f5f9;
+  padding: 4px;
+  border-radius: 10px;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.tabButton {
+  border: none;
+  background: transparent;
+  padding: 8px 12px;
+  font-weight: 600;
+  font-size: 14px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  color: #0f172a;
+}
+
+/* Two tabs layout (Notes + Discussion only) */
+.twoTabsLayout {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  width: 100%;
+}
+
+.twoTabsLayout .tabButton {
+  width: 100%;
+}
+
+
+.active {
+  background-color: #fff;
+  color: #63268d;
+}
+
+/* Tab Content */
+.tabContent {
+  margin: 20px 0;
+  flex: 1;
+}
+
+/* NOTES TAB */
+.addNoteCard {
+  background-color: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 20px;
+}
+
+.addNoteTitle {
+  font-weight: 700;
+  font-size: 16px;
+  color: #0f172a;
+  margin-bottom: 16px;
+}
+
+.textarea {
+  width: 100%;
+  min-height: 64px;
+  padding: 8px 12px;
+  font-size: 14px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  resize: none;
+  outline: none;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.textarea:focus {
+  border-color: #63268d;
+  box-shadow: 0 0 0 3px #53207680;
+}
+
+.noteFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 12px;
+}
+
+.noteTime {
+  font-weight: 600;
+  font-size: 12px;
+  color: #64748b;
+}
+
+.addNoteButton {
+  background-color: #63268d;
+  color: #fff;
+  font-weight: 700;
+  font-size: 12px;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.addNoteButton:hover {
+  background-color: #532076;
+}
+
+.notesList {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.noteItem {
+  background-color: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 16px;
+  cursor: pointer;
+  transition: border-color 0.3s ease;
+}
+
+.noteItem:hover {
+  border-color: #63268d;
+}
+
+.noteBadgeRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.noteBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: 700;
+  color: #63268d;
+  border: 1px solid #63268d;
+  border-radius: 6px;
+  padding: 4px 8px;
+}
+
+.noteText {
+  font-size: 14px;
+  color: #334155;
+  line-height: 1.5;
+}
+
+/* TRANSCRIPT TAB */
+.transcriptContainer {
+  background-color: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  margin: 20px 0;
+}
+
+.header {
+  padding: 20px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.transcriptTitle {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 4px 0;
+}
+
+.progreessbtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  white-space: nowrap;
+  border-radius: 0.375rem;
+  font-size: 13px;
+  font-weight: 500;
+  height: 2.25rem;
+  padding: 0.5rem 1rem;
+  transition: color 0.2s, background-color 0.2s;
+  cursor: pointer;
+  outline: none;
+  border: none;
+  background: transparent;
+}
+
+.content {
+  padding: 20px;
+  max-height: 24rem;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+
+.transcriptItem {
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.transcriptItem:hover {
+  background-color: #faf3ff;
+}
+
+.time {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+  font-size: 12px;
+  color: #64748b;
+}
+
+.text {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 14px;
+  color: #334155;
+  margin-top: 4px;
+  line-height: 1.5;
+  margin-bottom: 0;
+}
+
+/* DISCUSSION TAB */
+.discussionContainer {
+  background-color: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 20px;
+}
+
+.commentBox {
+  margin-bottom: 20px;
+}
+
+.commentInput {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  padding: 10px 12px;
+  font-size: 14px;
+  resize: none;
+  outline: none;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.commentInput:focus {
+  border-color: #63268d;
+  box-shadow: 0 0 0 3px #53207680;
+}
+
+.postButton {
+  background-color: #63268d;
+  color: #fff;
+  font-weight: 600;
+  font-size: 13px;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 16px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.postButton:hover {
+  background-color: #532076;
+}
+
+.commentsList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.commentItem {
+  background-color: #fafafa;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 12px 16px;
+}
+
+.commentHeader {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.commentUser {
+  font-weight: 700;
+  font-size: 14px;
+  color: #63268d;
+}
+
+.commentTime {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.commentText {
+  font-size: 14px;
+  color: #334155;
+  line-height: 1.5;
+}

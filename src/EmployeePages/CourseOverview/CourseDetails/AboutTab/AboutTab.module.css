@@ -1,0 +1,108 @@
+/* Container Card */
+.card {
+  background-color: #fff;
+  color: #1f1f1f;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+/* Header */
+.cardHeader {
+  padding: 1.5rem 1.5rem 0 1.5rem;
+}
+
+.cardTitle {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+/* Content */
+.cardContent {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Section Titles */
+.sectionTitle {
+  margin-bottom: 8px;
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+/* Learn List */
+.learnList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.learnItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+.icon {
+  flex-shrink: 0;
+  color: #00a63e;
+  margin-top: 2px;
+}
+
+/* Instructor Section */
+.instructor {
+  display: flex;
+  align-items: end;
+  gap: 1rem;
+}
+
+.avatar {
+  width: 64px;
+  height: 64px;
+  background: linear-gradient(135deg, #6366f1, #a855f7);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.instructorName {
+  color: #0f172a;
+  margin-bottom: 0;
+  font-size: 14px;
+}
+
+.instructorRole {
+  font-size: 14px;
+  color: #4a5565;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .cardContent {
+    gap: 1rem;
+  }
+
+  .avatar {
+    width: 56px;
+    height: 56px;
+    font-size: 1rem;
+  }
+
+  .learnItem {
+    font-size: 0.85rem;
+  }
+}

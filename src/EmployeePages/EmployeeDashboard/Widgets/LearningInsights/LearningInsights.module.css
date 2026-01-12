@@ -1,0 +1,180 @@
+.card {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow:
+    0 1px 3px rgba(0, 0, 0, 0.1),
+    0 1px 2px rgba(0, 0, 0, 0.06);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.headerLeft {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.sparkIcon {
+  color: #532076;
+  width: 20px;
+  height: 20px;
+}
+
+.title {
+  font-weight: 700;
+  font-size: 16px;
+  margin: 0;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #64748b;
+  margin: 0;
+}
+
+/* Content Section */
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Each Row */
+.row {
+  transition: all 0.3s ease;
+}
+
+.row:hover .iconBox {
+  transform: scale(1.1);
+}
+
+.rowHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 9px;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.iconBox {
+  width: 40px;
+  height: 40px;
+  border-radius: 14px;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease;
+  box-shadow:
+    0 1px 3px rgba(0, 0, 0, 0.1),
+    0 1px 2px rgba(0, 0, 0, 0.06);
+  font-size: 18px;
+  transform: scale(1)
+}
+
+.rowTitle {
+  font-weight: 700;
+  font-size: 14px;
+  color: #101828;
+  margin: 0;
+}
+
+.progressInfo {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 12px;
+  color: #6a7282;
+}
+
+.arrowIcon {
+  color: #00a63e;
+  width: 12px;
+  height: 12px;
+}
+
+.greenText {
+  color: #00a63e;
+}
+
+.right {
+  text-align: right;
+}
+
+.percentText {
+  font-weight: 700;
+  font-size: 18px;
+}
+
+/* Progress bar */
+.progressBar {
+  position: relative;
+  height: 12px;
+  background-color: #f3f4f6;
+  border-radius: 3.40282e38px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  border-radius: 3.40282e38px;
+  position: relative;
+  width: 0%;
+  animation: grow 1.2s ease-out forwards;
+}
+
+
+.glow {
+  position: absolute;
+  inset: 0;
+  opacity: 0.3;
+  background: linear-gradient(90deg,
+      transparent 0%,
+      rgba(255, 255, 255, 0.4) 50%,
+      transparent 100%);
+}
+
+@keyframes grow {
+  from {
+    width: 0%;
+  }
+
+  to {
+    width: var(--progress);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .card {
+    padding: 16px;
+  }
+
+  .iconBox {
+    width: 36px;
+    height: 36px;
+  }
+
+  .percentText {
+    font-size: 14px;
+  }
+
+  .title {
+    font-size: 15px;
+  }
+}

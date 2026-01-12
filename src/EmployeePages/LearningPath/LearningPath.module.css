@@ -1,0 +1,278 @@
+.spaceY6 {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.grid3Col {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .grid3Col {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  /* gap: 1.5rem; */
+}
+
+.cardContent {
+  padding: 0.7rem;
+  margin: 0px 15px;
+}
+
+.cardHeader {
+  padding: 1.3rem 1.5rem 0.3rem 1.3rem;
+}
+
+.cardTitle {
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.flexGap4 {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.flexGap2 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.iconBox {
+  padding: 0.75rem;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.blueBox {
+  background: #eff6ff;
+  color: #155dfc;
+}
+
+.greenBox {
+  background: #f0fdf4;
+  color: #00a63e;
+}
+
+.purpleBox {
+  background: #faf5ff;
+  color: #9810fa;
+}
+
+.icon {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.textGraySmall {
+  font-size: 0.875rem;
+  color: #4b5563;
+  margin-bottom: 0px;
+  margin-top: 13px;
+  margin-bottom: 5px;
+}
+
+
+
+.text2xl {
+  font-size: 24px;
+}
+
+/* In-progress courses */
+.spaceY4 {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.courseCard {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  border: 1px solid #e5e7eb;
+  padding: 1rem;
+  border-radius: 12px;
+  transition: 0.2s ease;
+}
+
+.courseCard:hover {
+  border-color: #818cf8;
+}
+
+.courseImageBox {
+  width: 6rem;
+  height: 6rem;
+  border-radius: 12px;
+  background: linear-gradient(to bottom right, #6366f1, #9333ea);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.largeIcon {
+  width: 2.5rem;
+  height: 2.5rem;
+  color: white;
+}
+
+.courseInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.courseTitle {
+  font-size: 1.125rem;
+  font-weight: 400;
+  margin-bottom: 0px;
+  margin-top: 7px;
+}
+
+.badge {
+  font-size: 0.75rem;
+  border-radius: 8px;
+  padding: 2px 8px;
+  background-color: var(--secondary, #f3f4f6);
+  color: white;
+  text-transform: capitalize;
+}
+
+.progressRow {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.progressBar {
+  background: #54207639;
+  height: 0.5rem;
+  width: 70%;
+  border-radius: 9999px;
+  overflow: hidden;
+  position: relative;
+}
+
+.progressIndicator {
+  background: #532076;
+  height: 100%;
+  width: 100%;
+  transform: translateX(-100%);
+  transition: transform 1s ease-in-out;
+}
+
+.textGraySmall2 {
+  font-size: 0.875rem;
+  color: #4b5563;
+  margin-bottom: 0px;
+}
+
+.primaryBtn {
+  background: #532076;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.primaryBtn:hover {
+  background-color: #69328e;
+
+}
+/* Completed */
+.grid2Col {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .grid2Col {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.completedCard {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1rem;
+  transition: 0.2s;
+}
+
+.completedCard:hover {
+  box-shadow: 0 2px 8px rgba(83, 32, 118, 0.2);
+
+}
+
+.completedFlex {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.completedIconBox {
+  width: 4rem;
+  height: 4rem;
+  border-radius: 12px;
+  background: linear-gradient(to bottom right, #10b981, #0d9488);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.completedIcon {
+  width: 2rem;
+  height: 2rem;
+  color: white;
+}
+
+.completedInfo {
+  flex: 1;
+}
+
+.completedBadge {
+  font-size: 0.75rem;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  padding: 2px 6px;
+  font-weight: 500;
+  color: #111827;
+}
+
+.viewBtn {
+  font-size: 0.825rem;
+  border-radius: 6px;
+  padding: 4px 10px;
+  border: none;
+  cursor: pointer;
+  background: transparent;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.viewBtn:hover {
+  background: #f3f4f6;
+}
+
+.completedRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}

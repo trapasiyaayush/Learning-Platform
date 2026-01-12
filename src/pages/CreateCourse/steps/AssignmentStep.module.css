@@ -1,0 +1,102 @@
+.wrapper {
+  color: black;
+  background: transparent;
+}
+
+.title {
+  font-size: 1.25rem;
+  margin-bottom: 2px;
+}
+
+.subtitle {
+  color: #64748b;
+  font-size: .9rem;
+}
+
+.assignmentBox {
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 18px 25px;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+  margin-top: 30px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.assignmentTitle {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.deleteBtn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #333;
+  height: 34px;
+  width: 34px;
+  border-radius: 8px;
+  transition: background 0.2s ease;
+}
+
+.deleteBtn:hover {
+  background: #f6f4f4;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 18px;
+}
+
+.inputGroup label {
+  font-size: 0.875rem;
+  color: black;
+  margin-top: 6px;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+.inputGroup input,
+.inputGroup textarea {
+  background: #f8f8f8;
+  border: 1px solid #d2d0d4;
+  font-size: 0.875rem;
+  border-radius: 8px;
+  padding: 7px 12px;
+  color: #000000;
+  outline: none;
+}
+
+
+
+.addBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background:  var(--primary);
+  border: none;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: .875rem;
+  font-weight: 500;
+  border: 2px solid #3d1b5c;
+  transition: background 0.3s ease;
+}
+
+.addBtn:hover {
+  color: white;
+  background: #3d1b5c;
+}

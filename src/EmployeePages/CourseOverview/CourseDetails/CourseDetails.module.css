@@ -1,0 +1,448 @@
+.backButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  white-space: nowrap;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  height: 36px;
+  padding: 0 16px;
+  background: transparent;
+  color: #333;
+  transition: all 0.2s ease-in-out;
+  cursor: pointer;
+  outline: none;
+  margin-bottom: 24px
+}
+
+.startlearningText {
+  color: #4a5565;
+  font-size: 12px;
+  text-align: center;
+  margin-bottom: 0;
+}
+
+.backicon {
+  width: 16px;
+  height: 16px;
+  margin-right: 4px;
+  stroke-width: 2;
+}
+
+/* Hover effect */
+.backButton:hover {
+  background-color: #f3f4f6;
+  color: #000;
+}
+
+.backButton:focus-visible {
+  box-shadow: 0 0 0 3px rgba(147, 197, 253, 0.6);
+}
+
+
+.gridContainer {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  width: 100%;
+  position: relative;
+}
+
+/*Left Section */
+.leftSection {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.rightSection {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+@media (min-width: 1032px) {
+  .gridContainer {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .leftSection {
+    grid-column: span 2;
+  }
+}
+
+
+.courseHeader {
+  display: flex;
+  flex-direction: column;
+  color: #0f172a;
+}
+
+/* --- Badge Section --- */
+.badgeWrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 5px 10px;
+  text-transform: capitalize;
+  white-space: nowrap;
+  transition: all 0.2s ease-in-out;
+  border: 1px solid #e2e8f0;
+  color: #0f172a;
+  background-color: #f9f9f9;
+}
+
+.primaryBadge {
+  background-color: #532076;
+  color: #fff;
+  border: none;
+}
+
+/* --- Title --- */
+.title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+/* --- Description --- */
+.description {
+  font-size: 16px;
+  color: #4a5565;
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+/* --- Meta Info --- */
+.metaInfo {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  font-size: 14px;
+  color: #4a5565;
+  flex-wrap: wrap;
+}
+
+.metaItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+  color: #4a5565;
+}
+
+.boldText {
+  font-weight: 700;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  .title {
+    font-size: 24px;
+  }
+
+  .description {
+    font-size: 15px;
+  }
+
+  .metaInfo {
+    gap: 16px;
+  }
+
+  .badgeWrapper {
+    flex-wrap: wrap;
+  }
+}
+
+
+.tabsContainer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.tabList {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background-color: #f1f5f9;
+  gap: 5px;
+  border-radius: 14px;
+  padding: 3px;
+  height: 38px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.tabButton {
+  background: transparent;
+  border: none;
+  outline: none;
+  border-radius: 14px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #0f172a;
+  cursor: pointer;
+  padding: 5px 0;
+  transition: all 0.3s ease;
+}
+
+.active {
+  background-color: #fff;
+  color: #111;
+}
+
+.tabContent {
+  margin-top: 17px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .tabList {
+    height: auto;
+    grid-template-columns: 1fr 1fr;
+    padding: 4px;
+  }
+
+  .tabButton {
+    font-size: 13px;
+    padding: 8px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .tabList {
+    grid-template-columns: 1fr;
+    gap: 6px;
+    padding: 6px;
+  }
+
+  .tabButton {
+    width: 100%;
+  }
+}
+
+/* Card Styling */
+.card {
+  background: #fff;
+  color: #1f1f1f;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.cardHeader {
+  padding: 1.5rem 1.5rem 0 1.5rem;
+}
+
+/* Content area */
+.cardContent {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Progress Section */
+.progressSection {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+
+.progressHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.progressTitle {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.progressPercent {
+  font-size: 0.9rem;
+}
+
+.progressBar {
+  position: relative;
+  height: 8px;
+  background: #54207639;
+  border-radius: 3.40282e38px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  border-radius: 9999px;
+  position: relative;
+  width: var(--progress);
+  background: var(--barColor);
+  transition: width 1s ease-in-out;
+}
+
+
+
+.glow {
+  position: absolute;
+  inset: 0;
+  opacity: 0.3;
+  background: linear-gradient(90deg,
+      transparent 0%,
+      rgba(255, 255, 255, 0.4) 50%,
+      transparent 100%);
+}
+
+
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  height: 36px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s all ease-in-out;
+  border: none;
+}
+
+.btnPrimary {
+  background-color: #532076;
+  color: white;
+}
+
+.btnPrimary:hover {
+  background-color: #591586;
+}
+
+.btnOutline {
+  background: transparent;
+  border: 1px solid #e2e8f0;
+  color: #111827;
+  padding: 0 54px;
+  white-space: nowrap;
+  width: 100%;
+}
+
+.btnOutline:hover {
+  background: #f3f4f6;
+}
+
+/* Icons */
+.cerificateicon {
+  margin-right: 7px;
+}
+
+.bottomcard {
+  background: #fff;
+  color: #1f1f1f;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.bottomcardContent {
+  padding: 1rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.cardTitle {
+  font-weight: 400;
+}
+
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  color: #0f172a;
+}
+
+.featureIcon {
+  color: #4a5565;
+}
+
+/* Responsive */
+@media (min-width: 768px) {
+  .container {
+    flex-direction: row;
+  }
+
+}
+
+/* Disabled button */
+.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Tooltip wrapper */
+.tooltipWrapper {
+  position: relative;
+  display: inline-block;
+}
+
+/* Tooltip */
+.tooltip {
+  position: absolute;
+  bottom: 120%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #532076;
+  color: #fff;
+  padding: 6px 16px;
+  border-radius: 8px;
+  font-size: 12px;
+  white-space: nowrap;
+  z-index: 10;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
+.tooltip::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  margin-left: -6px;
+  border-width: 6px;
+  border-style: solid;
+  border-color: #581c87 transparent transparent transparent;
+}
+
+
+.tooltipWrapper:hover .tooltip {
+  opacity: 1;
+  visibility: visible;
+}

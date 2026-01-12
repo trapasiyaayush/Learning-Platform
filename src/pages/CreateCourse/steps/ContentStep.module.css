@@ -1,0 +1,418 @@
+.wrapper {
+  color: #000000;
+  background: transparent;
+}
+
+.heading {
+  font-size: 1.25rem;
+  margin-bottom: 2px;
+}
+
+.subheading {
+  color: #64748b;
+  font-size: .9rem;
+}
+
+.moduleCard {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 18px 25px;
+  margin-bottom: 25px;
+  margin-top: 30px;
+}
+
+.moduleHeader {
+  position: relative;
+}
+
+.moduleHeader label {
+  flex: 0 0 150px;
+  font-size: 0.875rem;
+  color: black;
+  margin-top: 6px;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+.inputRow {
+  display: flex;
+  gap: 8px;
+}
+
+.documentRow {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.moduleHeader input {
+  flex: 1;
+  background: #f8f8f8;
+  border: 1px solid #d2d0d4;
+  font-size: 0.875rem;
+  border-radius: 8px;
+  padding: 7px 12px;
+  color: #000000;
+  outline: none;
+  margin-bottom: 10px;
+}
+
+/* Delete icon button */
+.deleteBtn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #333;
+  height: 34px;
+  width: 34px;
+  border-radius: 8px;
+  transition: background 0.2s ease;
+  /* padding-top: 17px; */
+}
+.deleteBtn1 {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #333;
+  height: 34px;
+  width: 34px;
+  border-radius: 8px;
+  transition: background 0.2s ease;
+  padding-top: 17px;
+}
+
+.deleteBtn:hover {
+  background: #f6f4f4;
+}
+
+.lessonCard {
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 18px;
+  border: 1px solid #e2e8f0;
+}
+
+.lessonHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.lessonHeader h5 {
+  font-size: .995rem;
+}
+
+.lessonRow {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.inputGroup {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.inputGroup label {
+  font-size: 0.875rem;
+  color: black;
+  margin-top: 6px;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+.inputGroup input {
+  background: #f8f8f8;
+  border: 1px solid #d2d0d4;
+  font-size: 0.875rem;
+  border-radius: 8px;
+  padding: 7px 12px;
+  color: #000000;
+  outline: none;
+  margin-bottom: 10px;
+
+}
+
+.documentTitle {
+  background: #f8f8f8;
+  border: 1px solid #d2d0d4;
+  font-size: 0.875rem;
+  border-radius: 8px;
+  padding: 7px 12px;
+  color: #000000;
+  outline: none;
+  margin-bottom: 10px;
+}
+
+.uploadBox {
+  margin-top: 10px;
+}
+
+.uploadBox label {
+  font-size: 0.875rem;
+  color: black;
+  margin: 6px 0;
+  font-weight: 500;
+}
+
+.uploadRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #dfdde0;
+  padding: 0px 12px;
+  border-radius: 8px;
+  flex: 2;
+  margin-top: 17px;
+}
+
+.uploadRow span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.875rem;
+  color: #6b6b6b;
+}
+
+
+.uploadBtn {
+  background: transparent;
+  color: rgb(0, 0, 0);
+  padding: 6px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  border: 1px solid #e3e2e5;
+  transition: background 0.3s ease;
+}
+
+.addLessonBtn {
+  background: transparent;
+  border: 1px solid #ccc8cf;
+  color: #000000;
+  font-size: .875rem;
+  font-weight: 500;
+  padding: 5px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: all 0.3s ease;
+}
+
+.addLessonBtn:hover {
+  background: #ededee;
+}
+
+.addModuleBtn {
+  background: var(--primary);
+  border: none;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: .875rem;
+  margin-top: 1px;
+  transition: background 0.3s ease;
+}
+
+.addModuleBtn:hover {
+  color: white;
+  background: #3d1b5c;
+}
+
+/* ===== Tabs Container ===== */
+.tabHeader {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  margin-bottom: 15px;
+  background: #f9fafb;
+  padding: 6px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+}
+
+/* ===== Individual Tab ===== */
+.tab {
+  flex: 1;
+  text-align: center;
+  /* padding: 8px 12px; */
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #4b5563;
+  background: transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.25s ease-in-out;
+  border: 1px solid transparent;
+}
+
+
+
+.activeTab {
+  background: var(--primary);
+  color: #fff;
+
+  box-shadow: 0 2px 5px rgba(21, 93, 252, 0.3);
+  transition: all 0.25s ease;
+}
+
+
+
+/* ===== Upload Section (inside tabs) ===== */
+
+/* ===== Upload Button ===== */
+.uploadBtn {
+  display: flex;
+  align-items: center;
+  background: transparent;
+  color: #fff;
+  /* border: ; */
+  /* border: none; */
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 0.875rem;
+  transition: all 0.25s ease;
+}
+
+.uploadBtn:hover {
+  background: #e9e9eb;
+}
+
+/* ===== Link Input Styles ===== */
+.linkRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.linkRow input {
+  flex: 1;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 0.875rem;
+}
+
+.addSmall,
+.removeSmall {
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  padding: 5px 10px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  color: #374151;
+  transition: 0.25s ease;
+}
+
+.addSmall:hover {
+  background: #e5e7ea;
+  color: #000000;
+
+}
+
+.removeSmall:hover {
+  background: #e5e7ea;
+  color: #000000;
+
+}
+
+
+/* ===== Transcript Section ===== */
+.transcriptRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.transcriptRow input {
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 0.875rem;
+}
+
+.transcriptRow input:first-child {
+  flex: 2;
+}
+
+.transcriptRow input:last-child {
+  width: 120px;
+}
+
+.transcriptRow button {
+  padding: 5px 10px;
+  border-radius: 6px;
+  /* border: 1px solid #ef4444; */
+  background: transparent;
+  /* color: #ef4444; */
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+
+/* ===== Add Transcript Button ===== */
+.addSmall {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 5px;
+}
+
+.documentList {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.documentItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f9fafb;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+}
+
+.docTitle {
+  font-size: 0.9rem;
+  color: #374151;
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.viewLink {
+  font-size: 0.85rem;
+  color: #2563eb;
+  margin-right: 8px;
+  text-decoration: underline;
+}
+
+.removeSmall {
+  background: transparent;
+  border: none;
+  color: #dc2626;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}

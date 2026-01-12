@@ -1,0 +1,23 @@
+  .layout {
+    display: flex;
+    height: 100vh;
+    background: #f9fafb;
+  }
+
+  .main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+  }
+
+  .content {
+    flex: 1;
+    padding: 2rem;
+  }
+
+  @media(max-width:730px) {
+    .content {
+      padding: 1rem;
+    }
+  }

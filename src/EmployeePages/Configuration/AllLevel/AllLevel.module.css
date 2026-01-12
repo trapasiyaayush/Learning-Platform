@@ -1,0 +1,297 @@
+.overlay{
+  height: 100vh;
+  width: 100vw;
+  background-color: rgba(0, 0, 0, 0.265);
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+  left: 0;
+  overflow-y: auto;
+}
+
+.searchContainer {
+  border: 1px solid #e2e8f0;
+  background-color: #fff;
+  padding: 23px;
+  border-radius: 12px;
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+
+.searchWrapper {
+  display: flex;
+  align-items: center;
+  border: 1px solid #e5e7eb;
+  background: #f8fafc;
+  border-radius: 8px;
+  padding: 8px 12px;
+  flex: 1;
+  min-width: 230px;
+  transition: all 0.2s ease;
+}
+
+.searchWrapper:focus-within {
+  border-color: #532076;
+   box-shadow: 0 0 0 3px #53207680;
+}
+
+.searchIcon {
+  font-size: 18px;
+  color: #afb3ba;
+  margin-right: 8px;
+}
+
+.searchInput {
+  border: none;
+  outline: none;
+  background: transparent;
+  width: 100%;
+  font-size: 14px;
+  color: #111827;
+}
+
+.BtnSection {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #532076;
+  color: white;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+
+.deleteBtn {
+  background: #ef4444;
+  color: #fff;
+  font-weight: 500;
+
+}
+
+.deleteBtn:hover {
+  background: #ef4444e6;
+
+}
+
+.createBtn {
+  border: none;
+  background: transparent;
+  color: inherit;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  padding: 24px;
+  overflow-x: hidden;
+}
+
+.tableContainer {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.table th {
+  color: #0f172a;
+  text-align: left;
+  padding: 10px 0px;
+  font-weight: 500;
+  white-space: nowrap;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.table td {
+  padding: 0px 2px;
+  color: #0f172a;
+  vertical-align: middle;
+  white-space: nowrap;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+
+.table tr:last-child td {
+  border-bottom: none;
+}
+
+.table tr:hover {
+  background-color: rgba(241, 245, 249, 0.5);
+}
+
+.orderCell {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.indexNum {
+  font-weight: 500;
+  border-radius: 8px;
+  font-size: 12px;
+  padding: 1px 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.arrowButtons {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.arrowBtn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 2px;
+  transition: background 0.2s;
+}
+
+.arrowBtn:hover {
+  background: #f0f0f0;
+  border-radius: 4px;
+}
+
+.levelBadge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 12px;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.beginner {
+  background-color: #10b981;
+}
+
+.intermediate {
+  background-color: #f59e0b;
+}
+
+.advanced {
+  background-color: #ef4444;
+}
+
+.description {
+  font-size: 14px;
+  color: #4a5565 !important;
+  max-width: 250px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.courseBadge {
+  font-weight: 500;
+  border-radius: 8px;
+  font-size: 12px;
+  padding: 3px 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.date {
+  color: #4a5565 !important;
+}
+
+.actionBtns {
+  display: flex;
+  gap: 16px;
+}
+
+
+.editBtn,
+.deleteIcon {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 5px;
+  transition: 0.2s;
+}
+
+.emptyRow {
+  text-align: center;
+  color: #888;
+  padding: 40px 0;
+}
+
+.checkbox {
+  margin-left: 8px;
+  width: 16px;
+  height: 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 4px;
+  background-color: #f8fafc;
+  color: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  outline: none;
+  box-shadow:
+    0 1px 2px rgba(95, 94, 94, 0.1)
+}
+
+.checkbox:focus-visible {
+  box-shadow: 0 0 0 3px rgba(0, 122, 255, 0.4);
+}
+
+.checkbox[data-state="unchecked"]:hover {
+  background-color: #f8f8f8;
+}
+
+.checked {
+  background-color: #532076;
+  color: #fff;
+  border-color: #532076;
+}
+
+.checkbox:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.Levelcontent{
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%);
+  top: 5%;
+}
+.loader{
+  border: 4px solid #f3f3f3; /* Light grey */
+  border-top: 4px solid #3498db; /* Blue color */
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  animation: spin 0.8s linear infinite;
+  
+  margin: 0 auto;
+}
+
+.loaderCell{
+  overflow: hidden;
+}
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}

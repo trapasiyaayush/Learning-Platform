@@ -1,0 +1,275 @@
+.dialogContainer {
+  background: #fff;
+  border-radius: 10px;
+  padding: 24px;
+  position: relative;
+  width: 500px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  color: black;
+}
+
+.dialogHeader {
+  margin-bottom: 15px;
+}
+
+.dialogTitle {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.dialogDescription {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.formSection {
+  margin-bottom: 1rem;
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 500;
+  margin-top: 12px;
+}
+
+.input {
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 0.9rem;
+  outline: none;
+  transition: 0.2s;
+  background-color: var(--input-background);
+  width: 218px;
+}
+
+.input:focus {
+  border-color: #532076;
+  box-shadow: 0 0 0 3px #53207680;
+}
+
+.grid2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 15px;
+}
+
+.selectTrigger {
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 8px 10px;
+  background-color: var(--input-background);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.2s;
+  width: 230px;
+}
+
+.selectValue {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.iconSmall {
+  width: 16px;
+  height: 16px;
+  color: #64748b;
+}
+
+.textarea {
+  resize: none;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.9375rem;
+  background-color: var(--input-background);
+  color: #111827;
+  transition: all 0.2s ease;
+  outline: none;
+  min-height: 4rem;
+}
+
+.textarea:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px #53207680;
+}
+
+.chevronIcon {
+  margin-left: 8px;
+  color: #c1c3c7;
+}
+
+.dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  max-height: 195px;
+  overflow-y: auto;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-top: 4px;
+  z-index: 10;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.dropdown::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+
+.dropdownItem {
+  padding: 5px 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.2s;
+  color: black;
+}
+
+.dropdownItem:hover {
+  background: #f8f8f8;
+}
+
+.activeItem {
+  background: #f8f8f8;
+}
+
+.leftPart {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.check {
+  margin-left: auto;
+  color: #6b21a8;
+}
+
+.colorPicker {
+  height: 36px;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  padding: 6px 10px;
+  border: 1px solid #e2dddd;
+}
+
+.previewBox {
+  border: 1px solid #ebe6e7;
+  border-radius: 10px;
+  padding: 16px;
+  background-color: #fbf9fa;
+}
+
+.previewLabel {
+  font-size: 14px;
+  color: #4a5565;
+  margin-bottom: 8px;
+}
+
+.previewContent {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+
+.previewIconWrapper {
+  padding: 9px;
+  border-radius: 8px;
+}
+
+.previewText {
+  font-size: 14px;
+  margin: 0;
+}
+
+.previewDesc {
+  color: #6a7282;
+  font-size: 12px;
+  margin-bottom: 0;
+}
+
+.dialogFooter {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 1rem;
+}
+
+.cancelBtn,
+.addBtn {
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  border: none;
+}
+
+.cancelBtn {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  color: #111827;
+}
+
+.cancelBtn:hover {
+  background: #e5e7eb;
+}
+
+.addBtn {
+  background: var(--primary);
+  color: #fff;
+}
+
+.addBtn:hover {
+  background: rgba(83, 32, 118, 0.9);
+}
+
+.closeBtn {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  opacity: 0.7;
+  transition: 0.2s;
+}
+
+.colorRow {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+
+.colorCodeBox {
+  width: 125px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 0.4rem 0.6rem;
+  font-size: 0.875rem;
+  color: #374151;
+  background-color: #f9fafb;
+}
+
+.closeBtn:hover {
+  opacity: 1;
+}

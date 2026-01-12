@@ -1,0 +1,264 @@
+.overlay {
+  height: 100vh;
+  width: 100vw;
+  background-color: rgba(0, 0, 0, 0.265);
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+  left: 0;
+  overflow-y: auto;
+}
+
+.searchContainer {
+  border: 1px solid #e2e8f0;
+  background-color: #fff;
+  padding: 23px;
+  border-radius: 12px;
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+
+.searchWrapper {
+  display: flex;
+  align-items: center;
+  border: 1px solid #e5e7eb;
+  background: #f8fafc;
+  border-radius: 8px;
+  padding: 8px 12px;
+  flex: 1;
+  min-width: 230px;
+  transition: all 0.2s ease;
+}
+
+.searchWrapper:focus-within {
+  border-color: #532076;
+  box-shadow: 0 0 0 3px #53207680;
+}
+
+.searchIcon {
+  font-size: 18px;
+  color: #afb3ba;
+  margin-right: 8px;
+}
+
+
+.searchInput {
+  border: none;
+  outline: none;
+  background: transparent;
+  width: 100%;
+  font-size: 14px;
+  color: #111827;
+}
+
+.BtnSection {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #532076;
+  color: white;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+
+.deleteBtn {
+  background: #ef4444;
+  color: #fff;
+  font-weight: 500;
+
+}
+
+.deleteBtn:hover {
+  background: #ef4444e6;
+
+}
+
+.createBtn {
+  border: none;
+  background: transparent;
+  color: inherit;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.container {
+  background: #fff;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  padding: 24px;
+  overflow: hidden;
+}
+
+.tableWrapper {
+  width: 100%;
+  /* overflow-x: auto; */
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.table th {
+  color: #0f172a;
+  text-align: left;
+  padding: 10px 7px;
+  font-weight: 500;
+  white-space: nowrap;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.table td {
+  padding: 8px;
+  color: #0f172a;
+  vertical-align: middle;
+  white-space: nowrap;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.table tr:last-child td {
+  border-bottom: none;
+}
+
+.tableRow:hover {
+  background: rgba(241, 245, 249, 0.5);
+}
+
+.categoryCell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.iconBox {
+  padding: 8px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.colorDot {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+  margin-top: 4px;
+}
+
+
+.desc {
+  max-width: 250px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 14px;
+  color: #4a5565 !important;
+}
+
+.status {
+  background: #532076;
+  color: white;
+  padding: 3px 8px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.courses {
+  font-weight: 500;
+  border-radius: 8px;
+  font-size: 12px;
+  padding: 3px 8px;
+  border: 1px solid #e2e8f0;
+}
+
+
+.date {
+  color: #4a5565 !important;
+}
+
+.actionBtns {
+  display: flex;
+  gap: 12px;
+}
+
+
+.editBtn,
+.deleteIcon {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 5px;
+  transition: 0.2s;
+}
+
+
+@media (max-width: 768px) {
+  .searchContainer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .BtnSection {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .searchWrapper {
+    max-width: 100%;
+  }
+}
+
+.checkbox {
+  width: 16px;
+  height: 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 4px;
+  background-color: #f8fafc;
+  color: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  outline: none;
+  box-shadow:
+    0 1px 2px rgba(95, 94, 94, 0.1)
+}
+
+.checkbox:focus-visible {
+  box-shadow: 0 0 0 3px rgba(0, 122, 255, 0.4);
+}
+
+.checkbox[data-state="unchecked"]:hover {
+  background-color: #f8f8f8;
+}
+
+.checked {
+  background-color: #532076;
+  color: #fff;
+  border-color: #532076;
+}
+
+.checkbox:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+
+.Categorycontent {
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%);
+  top: 5%;
+}

@@ -1,0 +1,41 @@
+.banner {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  text-align: center;
+  z-index: 9999;
+  padding: 10px;
+  font-weight: 600;
+  color: #fff;
+  animation: slideDown 0.4s ease forwards, fadeOut 0.4s ease 2.6s forwards;
+}
+
+/* Colors */
+.offline {
+  background: #e53935;
+  animation: slideDown 0.4s ease forwards; /* infinite visible */
+}
+
+.online {
+  background: #43a047;
+}
+
+/* Slide Down Animation */
+@keyframes slideDown {
+  from {
+    transform: translateY(-50%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0%);
+    opacity: 1;
+  }
+}
+
+/* Fade Out for online Banner */
+@keyframes fadeOut {
+  to {
+    opacity: 0;
+    transform: translateY(-50%);
+  }
+}

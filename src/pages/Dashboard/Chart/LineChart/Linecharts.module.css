@@ -1,0 +1,13 @@
+.lineContainer {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px 20px 20px 24px;
+  border: 1px solid var(--border);
+  flex: 1;
+}
+
+@media(max-width:1012px) {
+  .lineContainer {
+    margin-bottom: 20px;
+  }
+}

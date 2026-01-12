@@ -1,0 +1,487 @@
+/* Overlay */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 999;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 10px 20px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scroll-behavior: smooth;
+}
+
+.certificateImageWrapper {
+    background: white !important;
+    padding: 40px;
+}
+.modal,
+.certificateModal {
+  background: #fff !important;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 550px;
+  position: relative;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 0.3s ease;
+  border: 1px solid #ddd;
+  margin: 40px 0;
+}
+
+.modal {
+  padding: 2rem;
+}
+
+/* Close Button */
+.closeBtn {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  /* opacity: 0.7; */
+  transition: opacity 0.2s;
+  z-index: 12121;
+  width: 20px;
+  height: 20px;
+}
+
+.closeBtn:hover {
+  opacity: 1;
+}
+
+/* Icon Circle */
+.iconCircle {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: linear-gradient(to bottom right, #f3e8ff, #e9d4ff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon {
+  color: #532076;
+  width: 40px;
+  height: 40px;
+}
+
+
+/* Titles */
+.title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+
+/* Info Text */
+.infoText {
+  color: #4a5565;
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+/* Progress Card */
+.progressCard {
+  background: linear-gradient(to right, #faf5ff, #eff6ff);
+  border-radius: 14px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.progressHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.progressLabel {
+  font-weight: 600;
+  color: #444;
+}
+
+.progressPercent {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #532076;
+}
+
+/* Progress Bar */
+.progressBar {
+  background: #53207633;
+  border-radius: 999px;
+  height: 12px;
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+.progressFill {
+  background: #532076;
+  height: 100%;
+  width: 0;
+  transition: width 0.3s ease;
+}
+
+/* Remaining Text */
+.remainingText {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #4a5565;
+  text-align: center;
+}
+
+/* Button */
+.buttonContainer {
+  text-align: center;
+}
+
+.continueBtn {
+  margin-top: 10px;
+  background: #532076;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 7px 85px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: background 0.3s ease;
+}
+
+.continueBtn:hover {
+  background: #4a166d;
+}
+
+.playIcon {
+  margin-left: 4px;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .modal {
+    padding: 1.5rem;
+  }
+
+  .iconCircle {
+    width: 70px;
+    height: 70px;
+  }
+
+  .title {
+    font-size: 1.3rem;
+  }
+
+  .progressCard {
+    padding: 0.8rem;
+  }
+}
+
+
+
+/* Header */
+.certificateHeader {
+  background: linear-gradient(to right, #532076, #6b2a96, #532076);
+  color: #fff;
+  padding: 1rem;
+  position: relative;
+  overflow: hidden;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+.sparkleBg {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.1;
+  transform: rotate(303deg);
+}
+
+.sparkleIcon {
+  width: 140px;
+  height: 140px;
+  animation: rotateSparkle 15s linear infinite;
+  transform-origin: center;
+}
+
+@keyframes rotateSparkle {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.headerContent {
+  position: relative;
+  z-index: 2;
+}
+
+.awardsection {
+  display: flex;
+  margin-bottom: 10px;
+}
+
+.awardIcon {
+  width: 55px;
+  height: 55px;
+  margin: auto;
+}
+
+.congratsTitle {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.congratsSubtitle {
+  font-size: 0.8rem;
+  color: #e5d4f5;
+}
+
+/* Body */
+.certificateBody {
+  background: linear-gradient(to bottom right, #ffffff, #f7efff);
+  padding: 1.8rem;
+  border-radius: 12px;
+}
+
+.certificateCard {
+  background: #fff;
+  border: 4px double #532076;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  position: relative;
+  padding: 2rem;
+}
+
+.corner {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  border-color: #dab2ff;
+}
+
+.topLeft {
+  top: 0;
+  left: 0;
+  border-top: 4px solid #dab2ff;
+  border-left: 4px solid #dab2ff;
+  border-radius: 12px 0 0 0;
+}
+
+.topRight {
+  top: 0;
+  right: 0;
+  border-top: 4px solid #dab2ff;
+  border-right: 4px solid #dab2ff;
+  border-radius: 0 12px 0 0;
+
+}
+
+.bottomLeft {
+  bottom: 0;
+  left: 0;
+  border-bottom: 4px solid #dab2ff;
+  border-left: 4px solid #dab2ff;
+  border-radius: 0 0 0 12px;
+
+}
+
+.bottomRight {
+  bottom: 0;
+  right: 0;
+  border-bottom: 4px solid #dab2ff;
+  border-right: 4px solid #dab2ff;
+  border-radius: 0 0 12px 0;
+
+}
+
+.cardContent {
+  text-align: center;
+  position: relative;
+  z-index: 5;
+}
+
+.certificateLabel {
+  text-transform: uppercase;
+  color: #4a5565;
+  font-size: 14px;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+}
+
+.animationContainer{
+  height: 400px;
+  width: 400px;
+  /* margin-top: 1rem; */
+}
+.courseTitle {
+  font-size: 28px;
+  font-weight: 700;
+  padding: 0 60px;
+  color: #532076; /* solid fallback */
+}
+
+.presentedToText {
+  color: #4a5565;
+  margin-top: 1rem;
+}
+
+.studentName {
+  font-size: 25px;
+  font-weight: 700;
+  color: #222;
+  margin: 0.5rem 0;
+}
+
+.courseNote {
+  color: #4a5565;
+  max-width: 500px;
+  margin: 0 auto;
+  font-size: 0.95rem;
+}
+
+.courseDetails {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  margin: 2rem 0 3rem;
+  padding: 1rem 0;
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+}
+
+.detailLabel {
+  font-size: 0.8rem;
+  color: #6a7282;
+  margin-bottom: 4px;
+}
+
+.detailValue {
+  font-weight: 600;
+  color: #333;
+  font-size: 15px;
+}
+
+.signatures {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 3rem;
+  margin-top: 1.5rem;
+}
+
+.signatureLine {
+  width: 160px;
+  border-top: 2px solid #333;
+  margin: 0 auto 0.5rem;
+}
+
+.signatureName {
+  font-size: 14px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 2px;
+}
+
+.signatureRole {
+  font-size: 13px;
+  color: #777;
+}
+
+/* Buttons */
+.actions {
+  margin-top: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.actionBtn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid #ccc;
+  background: #fff;
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.actionBtn:hover {
+  background: #f7f7f7;
+}
+
+.closeBtnCertificate {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  opacity: 0.7;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.closeBtnCertificate:hover {
+  opacity: 1;
+  color: rgb(22, 22, 22);
+}
+
+@media (max-width: 600px) {
+  .certificateModal {
+    width: 95%;
+    max-width: none;
+  }
+
+  .courseDetails {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .signatures {
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+}

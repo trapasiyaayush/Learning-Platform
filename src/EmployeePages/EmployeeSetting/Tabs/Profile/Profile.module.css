@@ -1,0 +1,188 @@
+.profileContainer {
+  border-radius: 12px;
+  max-width: 700px;
+  margin: auto;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #0f172b;
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #62748e;
+  margin-bottom: 24px;
+}
+
+/* Profile Picture Section */
+.photoSection {
+  display: flex;
+  align-items: end;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 2px solid #e2e8f0;
+  object-fit: cover;
+}
+
+.changePhotoBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  padding: 5px 10px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: white;
+  color: #0f172a;
+  cursor: pointer;
+  font-weight: 500;
+  white-space: nowrap;
+  margin-top: 14px;
+  transition: all 0.2s;
+}
+
+.changePhotoBtn:hover {
+  background: #f3f4f6;
+}
+
+.fileNote {
+  font-size: 12px;
+  color: #62748e;
+  margin-top: 7px;
+  font-weight: 400;
+}
+
+/* Divider */
+.divider {
+  border: 0;
+  border-top: 1.8px solid #9ea0a3;
+  margin: 6px 0;
+}
+
+/* Form Layout */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.fieldGroup label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #0f172a;
+  margin-top: 6px;
+}
+
+.fieldGroup input,
+.fieldGroup textarea {
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+  border-radius: 8px;
+  height: 36px;
+  padding: 4px 12px;
+  font-size: 14px;
+  width: 100%;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.fieldGroup input:focus,
+.fieldGroup textarea:focus {
+  border-color: #532076;
+  box-shadow: 0 0 0 3px #53207680;
+}
+
+.fieldGroup textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.error {
+  color: #dc2626;
+  font-size: 12px;
+}
+
+.infoText {
+  font-size: 12px;
+  color: #62748e;
+}
+
+/* Buttons */
+.buttonRow {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding-top: 12px;
+}
+
+.cancelBtn {
+  border: 1px solid #d1d5db;
+  background: white;
+  color: #0f172a;
+  padding: 0px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.cancelBtn:hover {
+  background: #f3f4f6;
+}
+
+.saveBtn {
+  background: #532076;
+  color: white;
+  border: none;
+  padding: 6px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.saveBtn:hover {
+  background: #591586;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .row {
+    grid-template-columns: 1fr;
+  }
+
+  .photoSection {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .avatar {
+    width: 70px;
+    height: 70px;
+  }
+
+  .profileContainer {
+    padding: 16px;
+  }
+}

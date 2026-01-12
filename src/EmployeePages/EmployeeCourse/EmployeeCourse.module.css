@@ -1,0 +1,336 @@
+.searchContainer {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+/* ===== Search Input ===== */
+.searchWrapper {
+  display: flex;
+  align-items: center;
+  background: #f8fafc;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 7px 12px;
+  flex: 1;
+  min-width: 230px;
+  transition: all 0.2s ease;
+}
+
+.searchWrapper:focus-within {
+  border-color: #532076;
+  box-shadow: 0 0 0 3px #53207680;
+
+}
+
+.searchIcon {
+  font-size: 20px;
+  color: #99a1af;
+  margin-right: 8px;
+}
+
+.searchInput {
+  border: none;
+  outline: none;
+  background: transparent;
+  width: 100%;
+  font-size: 14px;
+  color: #111827;
+}
+
+
+/* ==== Tabs Section ==== */
+.tabsContainer {
+  display: flex;
+  justify-content: center;
+  background-color: #f1f5f9;
+  border-radius: 14px;
+  padding: 2px 5px;
+  height: 36px;
+  width: fit-content;
+  white-space: nowrap;
+  gap: 6px;
+}
+
+.tabButton {
+  flex: 1;
+  border: none;
+  background: transparent;
+  border-radius: 14px;
+  padding: 0px 12px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.tabButton:hover {
+  background-color: #e5e7eb;
+}
+
+.activeTab {
+  background-color: #ffffff;
+  color: #0f172a;
+  box-shadow: 0 0 3px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .searchContainer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .searchWrapper {
+    width: 100%;
+  }
+}
+
+/* ==== Card list=== */
+.cardsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(297px, 1fr));
+  gap: 24px;
+  justify-content: start;
+  margin-top: 30px;
+  width: 100%;
+  position: relative;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e6e6e6;
+  border-radius: 14px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  border-color: #63268d;
+  /* box-shadow: 0 6px 18px rgba(99, 38, 141, 0.15); */
+}
+
+.cardHeader {
+  position: relative;
+  height: 192px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #532076;
+}
+
+.thumnailimg {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.courseIcon {
+  width: 64px;
+  height: 64px;
+  color: white;
+  opacity: 0.9;
+  transition: transform 0.3s;
+}
+
+.card:hover .courseIcon {
+  transform: scale(1.1);
+}
+
+.bookIcon {
+  position: absolute;
+  top: 14px;
+  right: 12px;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 8px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.bookIcon:hover {
+  transform: scale(1.1);
+}
+
+.bookmarkOutline {
+  color: #45556c;
+  font-size: 16px;
+}
+
+.bookmarkFilled {
+  color: #63268d;
+  font-size: 15px;
+}
+
+.cardBody {
+  padding: 20px;
+  position: relative;
+}
+
+.badges {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 12px;
+}
+
+.badgeLeft {
+  display: flex;
+  gap: 8px;
+}
+
+.badge {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: capitalize;
+  border-radius: 8px;
+  border: 1px solid #cad5e2;
+  padding: 4px 8px;
+  color: #45556c;
+}
+
+.badgePrimary {
+  background: #faf3ff;
+  color: #6d24a0;
+  border-color: #f6e9ff;
+}
+
+.cardTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 22px;
+  line-height: 1.3;
+}
+
+.card:hover .cardTitle {
+  color: #63268d;
+}
+
+.cardDesc {
+  font-size: 0.875rem;
+  color: #4a5565;
+  line-height: 1.5;
+  margin-bottom: 12px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.cardFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #edeaea;
+  padding-top: 14px;
+}
+
+.duration {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.iconWrapper {
+  width: fit-content;
+  padding: 9px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ede2f5;
+}
+
+.iconSvg {
+  width: 16px;
+  height: 16px;
+  color: #532076;
+}
+
+.students {
+  text-align: right;
+}
+
+.studentCount {
+  display: block;
+  text-align: right;
+  font-size: 12px;
+  color: #111;
+}
+
+.duration p,
+.students p {
+  margin: 0;
+  font-size: 10px;
+  font-weight: 600;
+  color: #62748e;
+}
+
+.students strong,
+.duration strong {
+  font-size: 12px;
+  color: #111;
+}
+
+/* ---------- PROGRESS CIRCLE ---------- */
+
+.progressCircle {
+  position: absolute;
+  top: 7px;
+  left: 15px;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.progressCircle::before {
+  content: "";
+  position: absolute;
+  width: 46px;
+  height: 46px;
+  background: rgba(255, 255, 255, 0.9);
+  /* White transparent */
+  border-radius: 50%;
+  z-index: 0;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.15);
+}
+
+
+
+.progressSvg {
+  position: relative;
+  z-index: 1;
+  transform: rotate(-90deg);
+}
+
+.progressActive {
+  transition: stroke-dasharray 0.5s;
+}
+
+.progressText {
+  position: absolute;
+  z-index: 2;
+  font-size: 10px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+@media (max-width: 768px) {
+  .progressCircle {
+    align-self: flex-end;
+    margin-top: 10px;
+  }
+
+}

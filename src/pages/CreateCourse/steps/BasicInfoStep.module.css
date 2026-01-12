@@ -1,0 +1,81 @@
+.basicForm {
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  color: black;
+  margin-top: 10px;
+}
+
+.basicInfo {
+  font-size: 1.25rem;
+  margin-bottom: 2px;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.inputGroup label {
+  font-weight: 500;
+  font-size: .875rem;
+  color: black;
+  margin-top: 6px;
+  margin-bottom: 5px;
+}
+
+.inputGroup input,
+.inputGroup textarea,
+.inputGroup select {
+  background: #f8f8f8;
+  border: 1px solid #d2d0d4;
+  font-size: .875rem;
+  border-radius: 8px;
+  padding: 6px 12px;
+  color: #000000;
+  outline: none;
+  resize: none;
+  margin-bottom: 10px;
+}
+
+.inputGroup textarea {
+  height: 100px;
+}
+
+.dropdown {
+  background-color: transparent;
+}
+
+.row {
+  display: flex;
+  gap: 20px;
+}
+
+.uploadBox {
+  border: 1.5px dashed #d2d0d4;
+  border-radius: 8px;
+  padding: 25px;
+  text-align: center;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.uploadBox:hover {
+  background: #f8f8f8;
+}
+
+.uploadBox input {
+  display: none;
+}
+
+.uploadBox span {
+  font-size: 13px;
+  color: #0b0b0b;
+}
+
+@media (max-width: 768px) {
+  .row {
+    flex-direction: column;
+  }
+}

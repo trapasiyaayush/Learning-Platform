@@ -1,0 +1,386 @@
+.container {
+  background: #fff;
+  border-radius: 14px;
+  width: 100%;
+  border: 1px solid #e2e8f0;
+  /* box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05); */
+}
+
+/* ---------- HEADER CARD ---------- */
+.cardContent {
+  display: flex;
+  border-top-left-radius: 14px;
+  border-top-right-radius: 14px;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 21px 21px;
+  background-color: rgba(241, 245, 249, 0.5);
+
+  flex-wrap: wrap;
+  position: relative;
+}
+
+.leftSection {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.topRow {
+  display: flex;
+  gap: 12px;
+}
+
+.courseTitle {
+  font-size: 20px;
+  font-weight: 500;
+  color: #000;
+}
+
+.badge {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: #faf3ff;
+  border: 1px solid #f6e9ff;
+  color: #6d24a0;
+  font-size: 10px;
+  font-weight: 700;
+  border-radius: 1200px;
+  padding: 0px 8px;
+  height: 26px;
+  padding: 0 8px;
+}
+
+.bottomRow {
+  display: flex;
+}
+
+.courseInfo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #64748b;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.divider {
+  color: #64748b;
+}
+
+.userImages {
+  display: flex;
+  align-items: center;
+  margin-left: 10px;
+}
+
+.userAvatar {
+  width: 27x;
+  height: 27px;
+  border-radius: 50%;
+  border: 1px solid #fff;
+  margin-left: -8px;
+  object-fit: cover;
+}
+
+.userAvatar:first-child {
+  margin-left: 0;
+}
+
+.extraCircle {
+  width: 27px;
+  height: 27px;
+  border-radius: 50%;
+  background-color: #63268d;
+  color: #fff;
+  font-size: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: -8px;
+  font-weight: 600;
+}
+
+/* ---------- PROGRESS CIRCLE ---------- */
+
+.progressCircle {
+  position: absolute;
+  top: 17px;
+  right: 15px;
+  width: 64px;
+  height: 64px;
+}
+
+.progressSvg {
+  transform: rotate(-90deg);
+}
+
+.progressActive {
+  transition: stroke-dasharray 0.5s;
+}
+
+.progressText {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+/* ---------- LESSONS ---------- */
+.curriculumWrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+.lessonCard {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 20px;
+  border-top: 1px solid #e5e7eb;
+  transition: background 0.3s ease;
+  cursor: pointer;
+}
+
+.lessonCard:hover {
+  background-color: rgba(241, 245, 249, 0.5);
+
+}
+
+.lessonCardLeft {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.iconBox {
+  width: 42px;
+  height: 42px;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.completedIcon {
+  background: #f0fdf4;
+}
+
+.playIcon {
+  background: #f8efff;
+}
+
+.lessonInfo h4 {
+  font-size: 14px;
+  font-weight: 700;
+  color: #0f172b;
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 9px;
+}
+
+.duration {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  color: #62748e;
+  font-weight: 600;
+}
+
+.videoTag {
+  background: #f9f3f4;
+  border-radius: 6px;
+  border: 1px solid #e2e8f0;
+  padding: 2px 5px;
+  font-size: 10px;
+  font-weight: 500;
+  color: #62748e;
+}
+
+/* ---------- STATUS BUTTON ---------- */
+.statusBtn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  border-radius: 6px;
+  padding: 0 8px;
+  height: 26px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.completedBtn {
+  background: #dcfce7;
+  border: 1px solid #bbf7d0;
+  color: #16a34a;
+}
+
+.startBtn {
+  background: #63268d;
+  color: #fff;
+  border: 1px solid #63268d;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 768px) {
+  .cardContent {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .progressCircle {
+    align-self: flex-end;
+    margin-top: 10px;
+  }
+
+  .lessonCard {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .statusBtn {
+    align-self: flex-end;
+  }
+}
+
+/* container for right side actions */
+.lessonCardRight {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 8px;
+  min-width: 120px;
+}
+
+/* Completed */
+.completedWrap {
+  display: flex;
+  align-items: center;
+}
+
+.completedBadge {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  background: #dcfce7;
+  border: 1px solid #bbf7d0;
+  color: #16a34a;
+  border-radius: 6px;
+  padding: 0 8px;
+  height: 26px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* Start small button */
+.startWrap {
+  display: flex;
+  align-items: center;
+}
+
+.startBtnSmall {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  background: #63268d;
+  color: #fff;
+  border: 1px solid #63268d;
+  border-radius: 6px;
+  padding: 0 8px;
+  height: 26px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* Resume block */
+.resumeWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
+
+.resumeBadge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #cefafe;
+  color: #0092b8;
+  border: 1px solid #a2f4fd;
+  border-radius: 6px;
+  padding: 0 8px;
+  height: 26px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* Resume Row: bar + percentage */
+.resumeProgressRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 60px;
+}
+
+/* --- Your Progress Bar --- */
+.progressBar {
+  position: relative;
+  height: 8px;
+  background: #54207639;
+  border-radius: 9999px;
+  overflow: hidden;
+  flex: 1;
+}
+
+.progressFill {
+  height: 100%;
+  border-radius: 9999px;
+  position: relative;
+  width: var(--progress);
+  background: var(--barColor);
+  transition: width 0.8s ease-in-out;
+}
+
+.glow {
+  position: absolute;
+  inset: 0;
+  /* box-shadow: 0 0 8px rgba(83, 32, 118, 0.5); */
+}
+
+/* Percentage text */
+.percentLabel {
+  color: #532076;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+/* responsive tweak */
+@media (max-width: 720px) {
+  .lessonCardRight {
+    min-width: 90px;
+  }
+
+  .resumeBadge {
+    padding: 6px 8px;
+    font-size: 12px;
+  }
+
+  .percentLabel {
+    font-size: 14px;
+  }
+}

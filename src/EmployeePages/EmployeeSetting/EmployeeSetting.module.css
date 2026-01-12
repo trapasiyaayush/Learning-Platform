@@ -1,0 +1,229 @@
+.overlay {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 999;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+
+.dialogWrapper {
+  position: relative;
+  background: #fff;
+  max-width: 900px;
+  margin: 2rem auto;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  max-height: 90vh;
+  height: 90vh;
+}
+
+.headericons {
+  position: absolute;
+  right: 20px;
+  top: 10px;
+  opacity: 0.7;
+}
+
+.headericons:hover {
+  opacity: 1;
+}
+
+.dialogHeader {
+  position: relative;
+  padding: 24px 24px 16px 24px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.headerOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right,
+      rgba(83, 32, 118, 0.05),
+      rgba(8, 145, 178, 0.05),
+      rgba(83, 32, 118, 0.05));
+  pointer-events: none;
+}
+
+.headerContent {
+  position: relative;
+  display: flex;
+  /* align-items: center; */
+  justify-content: space-between;
+}
+
+.headerLeft {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logoBox {
+  width: 40px;
+  height: 40px;
+  background-color: #532076;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(83, 32, 118, 0.3);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.headerLeft h2 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.headerLeft p {
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 0;
+
+}
+
+/* Main body layout */
+.dialogBody {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  height: 100%;
+}
+
+/* Sidebar */
+.sidebar {
+  flex-shrink: 0;
+  width: 240px;
+  background: #f8fafc;
+  border-right: 1px solid #e2e8f0;
+  padding: 16px;
+  position: sticky;
+  top: 0;
+  align-self: flex-start;
+  height: 100%;
+  overflow-y: auto;
+}
+
+.menuButton {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border: none;
+  margin: 7px 0 0;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  background: transparent;
+  color: #314158;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.menuButton:hover:not(.activeMenu) {
+  background-color: #fff;
+  color: #314158;
+  box-shadow: 0 1px 3px 0 #0000001a, 0 1px 2px -1px #0000001a;
+}
+
+.activeMenu {
+  background: #532076;
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(83, 32, 118, 0.2);
+}
+
+/* Main content */
+.mainContent {
+  flex: 1;
+  overflow-y: auto;
+  background: #fff;
+  padding: 25px;
+  max-height: calc(90vh - 120px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .dialogBody {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    display: flex;
+    overflow-x: auto;
+    border-right: none;
+    border-bottom: 1px solid #e2e8f0;
+  }
+
+  .menuButton {
+    flex: none;
+    white-space: nowrap;
+  }
+}
+
+
+.footerWrapper {
+  border-top: 1px solid #e2e8f0;
+  background-color: #fcf9fa;
+  padding: 12px 24px;
+}
+
+.footerContent {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #62748e;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* Left Section */
+.leftSection {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.shieldIcon {
+  width: 14px;
+  height: 14px;
+  color: #532076;
+}
+
+/* Right Section */
+.rightSection {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.brandText {
+  font-weight: 600;
+  background: linear-gradient(to right, #532076, #0891b2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .footerContent {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .rightSection {
+    font-size: 12px;
+  }
+}

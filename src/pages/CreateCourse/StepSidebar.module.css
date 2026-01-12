@@ -1,0 +1,208 @@
+.sidebar {
+  width: 250px;
+  background: #ffffff;
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  padding: 20px 10px;
+  border-right: 1px solid #e2e8f0;
+  box-sizing: border-box;
+}
+
+/* Back button */
+.backbtn {
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  width: 100%;
+  padding: 10px 0;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 13px;
+  transition: all 0.3s ease-in-out;
+}
+
+.backbtn:hover {
+  transform: translateY(-2px);
+  background-color: #4a1a6e;
+  color: #fff;
+}
+
+.backbtn svg {
+  transition: transform 0.4s ease;
+}
+
+.backbtn:hover svg {
+  transform: translateX(-5px);
+}
+
+/* Step wrapper */
+.stepsWrapper {
+  position: relative;
+  width: 100%;
+  margin-top: 25px;
+  padding-left: 12px;
+}
+
+.line {
+  position: absolute;
+  top: 20px;
+  left: 36px;
+  width: 3px;
+  height: calc(100% - 40px);
+  background: #ebe6e7;
+  z-index: 0;
+}
+
+.progressLine {
+  position: absolute;
+  top: 20px;
+  left: 36px;
+  width: 3px;
+  background: linear-gradient(180deg, var(--primary) 0%, var(--primary) 100%);
+  border-radius: 2px;
+  z-index: 1;
+  transition: height 0.4s ease-in-out;
+}
+
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  position: relative;
+  z-index: 2;
+  margin-top: 20px;
+}
+
+/* Step item */
+.stepItem {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: #a6aed3;
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 3;
+}
+
+.iconCircle {
+  width: 50px;
+  height: 50px;
+  background: #efeeee;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  color: #6d737a;
+  transition: all 0.3s ease;
+}
+
+.iconCircle h3 {
+  font-size: 1rem;
+}
+
+.active .iconCircle,
+.completed .iconCircle {
+  background: var(--primary);
+
+  color: white;
+}
+
+.textBox h4 {
+  font-size: .895rem;
+  margin: 0;
+  color: #a09e9e;
+  font-weight: 500;
+}
+
+.textBox span {
+  font-size: .75rem;
+  color: #919296;
+  font-weight: 400;
+}
+
+.active .textBox h4,
+.completed .textBox h4 {
+  color: #000000;
+}
+
+/* ==============================
+   📱 MOBILE RESPONSIVE SECTION
+   ============================== */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #ddd;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    background: #fff;
+  }
+
+  .backbtn {
+    width: 95%;
+    font-size: 14px;
+    padding: 8px;
+    border-radius: 10px;
+    position: relative;
+    top: 0;
+    left: 0;
+  }
+
+  .stepsWrapper {
+    width: 100%;
+    margin-top: 15px;
+    padding-left: 0;
+  }
+
+  .line,
+  .progressLine {
+    display: none;
+  }
+
+  .steps {
+    flex-direction: row;
+    gap: 20px;
+    justify-content: flex-start;
+    align-items: center;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 10px 5px;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    /* Firefox */
+  }
+
+  .steps::-webkit-scrollbar {
+    display: none;
+    /* Chrome, Safari */
+  }
+
+  .stepItem {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    min-width: 85px;
+  }
+
+  .iconCircle {
+    width: 45px;
+    height: 45px;
+    font-size: 14px;
+  }
+
+  .textBox h4 {
+    font-size: 12px;
+    margin-top: 5px;
+  }
+
+  .textBox span {
+    font-size: 10px;
+  }
+}

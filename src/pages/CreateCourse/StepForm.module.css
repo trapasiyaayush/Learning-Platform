@@ -1,0 +1,164 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: transparent;
+  height: 100%;
+  font-family: var(--font-family);
+}
+
+.formBox {
+  display: flex;
+  background: transparent;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 1000px;
+  color: white;
+  overflow: hidden;
+  height: 100%;
+  flex-wrap: wrap;
+  border: 1px solid #e2e8f0;
+
+}
+
+.rightContent {
+  flex: 1;
+  padding: 20px 20px;
+  height: 100%;
+  overflow-y: auto;
+  transition: all 0.3s ease;
+  background-color: white;
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+  position: relative;
+
+}
+
+.stepCount {
+  margin-top: 10px;
+  font-size: 13px;
+  font-weight: 400;
+  position: absolute;
+  right: 20px;
+  background-color: #3d1b5c;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 10px;
+}
+
+.buttonGroup {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 25px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+.leftButtons,
+.rightButtons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Shared button styles */
+.saveBtn,
+.prevBtn,
+.nextBtn {
+  padding: 8px 30px;
+  border-radius: .5rem;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: .875rem;
+  transition: background 0.3s ease, opacity 0.3s ease;
+}
+
+.saveBtn,
+.prevBtn {
+  background-color: #fff;
+  border: 1px solid #e2e8f0;
+}
+
+.nextBtn {
+  background: #3d1b5c;
+  color: #fff;
+  border: none;
+}
+
+/* Hover effect */
+.nextBtn:hover {
+  background-color: #69328e;
+}
+
+.prevBtn:hover,
+.saveBtn:hover {
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+.disabledBtn {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+
+
+
+@media (max-width: 768px) {
+  .formBox {
+    flex-direction: column;
+  }
+
+  .rightContent {
+    padding: 30px;
+  }
+}
+
+.stepContent {
+  transition: all 0.5s ease-in-out;
+  animation-duration: 0.6s;
+  animation-fill-mode: both;
+}
+
+/* When moving to next step */
+.slideInLeft {
+  animation-name: slideInLeft;
+}
+
+/* When going back */
+.slideInRight {
+  animation-name: slideInRight;
+}
+
+@keyframes slideInLeft {
+  0% {
+    opacity: 0;
+    transform: translateX(60px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  0% {
+    opacity: 0;
+    transform: translateX(-60px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+@media(min-width:1500px){
+.formBox{
+    max-width: 1300px;
+}
+}
+.editBanner{
+  color: black;
+}
